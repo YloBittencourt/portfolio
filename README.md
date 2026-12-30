@@ -10,10 +10,10 @@ JavaScript · TypeScript · Node.js · React · Angular · Python · Java/Spring
 
 ## Projetos em destaque
 
-- **Autenticação com JWT** — Angular + Spring Boot, Spring Security/BCrypt, API REST e testes nos dois lados: https://github.com/YloBittencourt/projeto-autenticacao
-- **InvestPainel** — painel de carteira B3 com TypeScript, Vite, Tailwind e Supabase: https://github.com/YloBittencourt/invest
+- **Mercado Fácil** — app web mobile-first (PWA) para lista de compras, comparação de preços e custo-benefício: https://mercafacil.vercel.app · https://github.com/YloBittencourt/mercado-facil
+- **HAZE — Landing Page** — página oficial de lançamento do single *CANGAÇO*, otimizada com WebP, SEO técnico e cache na Vercel: https://www.eohze.com · https://github.com/YloBittencourt/haze-landing-page
+- **Clínica InovaLab** — site institucional e interativo com consulta de exames/preparo, check-ups, coleta domiciliar e pré-agendamento via WhatsApp: https://clinica-inovalab.vercel.app · https://github.com/YloBittencourt/ClinicaInovalab
 - **customer-crud** — Python com TDD e 33 testes automatizados (pytest): https://github.com/YloBittencourt/customer-crud
-- **PROTEGE API** — Node.js/Express/MySQL: https://github.com/YloBittencourt/Protege_API
 
 ## Contato
 
